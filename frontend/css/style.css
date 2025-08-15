@@ -1,0 +1,73 @@
+/* css/style.css */
+
+/* Utilisation d'une police plus moderne et douce */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa; /* Un gris très clair */
+}
+
+/* Style pour les cartes de connexion/inscription */
+.card {
+    border-radius: 1rem; /* Bords bien arrondis */
+    border: none;
+}
+
+.card-body {
+    padding: 2.5rem;
+}
+
+/* Style pour les boutons */
+.btn-primary {
+    background-color: #007bff; /* Un bleu classique et rassurant */
+    border-color: #007bff;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* Style pour les champs de formulaire */
+.form-control {
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Style pour le tableau de bord */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,.04);
+}
+
+.dashboard-card {
+    border-radius: 0.75rem;
+    border: 1px solid #e9ecef;
+    transition: box-shadow 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,.1);
+}
+
+.list-group-item {
+    border-color: #e9ecef;
+}
+
+.text-primary {
+    color: #007bff !important;
+}
+
+.bg-soft-primary {
+    background-color: rgba(0, 123, 255, 0.1);
+}
+
